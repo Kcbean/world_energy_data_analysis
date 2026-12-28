@@ -1,0 +1,6 @@
+# Unpinned packages inferred from original imports; historical versions unknown.
+numpy
+pandas
+matplotlib
+seaborn
+ipython
